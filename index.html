@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solo IELTS – Listening và từ vựng</title>
+<meta name="claude:search" content="App học từ vựng IELTS theo từng bài Listening: danh sách bài nghe theo Part 1–2 và Part 3–4, cấp độ từ E đến S theo số bài hoàn thành. Mỗi bài có 25 từ và cụm từ lấy từ lời thoại vùng đáp án, kèm nghĩa tiếng Việt, từ loại, phiên âm, nút nghe, flashcard lật thẻ, quiz nghĩa, dạng từ, trọng âm, chính tả, và câu hỏi nghe thật của đề có lời thoại, mốc thời gian và chỗ tải audio gốc. Giống Anki hoặc Quizlet cho Listening.">
+<style>
+:root{color-scheme:light;--bg:#f7f6f2;--panel:#ffffff;--panel2:#f2f3f6;--line:#dfe2e8;--ink:#1b2230;--muted:#5d6779;--acc:#0b6fb8;--acc2:#5446d1;--ok:#1d8a52;--bad:#c9372c;--gold:#a8650a;--top:#ffffff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;overflow-x:clip}
+button{font:inherit;cursor:pointer}
+.top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);background:var(--top);position:sticky;top:0;z-index:5;flex-wrap:wrap}
+.brand{font-weight:800;font-size:17px}.brand span{color:var(--acc)}
+.tabs{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid transparent;color:var(--muted);padding:7px 12px;border-radius:8px;min-height:40px}
+.tabs button.on{color:var(--ink);border-color:var(--line);background:var(--panel)}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 80px}
+.narrow{max-width:860px;margin:0 auto}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+h1{font-size:26px;line-height:1.15;margin:0 0 6px}
+h2{margin:0 0 10px;font-size:20px}
+.muted{color:var(--muted)}.small{font-size:13px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.btn{background:var(--panel2);border:1px solid var(--line);color:var(--ink);padding:10px 16px;border-radius:10px;min-height:44px}
+.btn:hover{border-color:var(--acc)}
+.btn.pri{background:linear-gradient(135deg,var(--acc),var(--acc2));border:none;color:#fff;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.step{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:14px;text-align:left;color:var(--ink)}
+.step b{display:block;color:var(--gold);font-size:12px}
+.say{background:none;border:1px solid var(--line);color:var(--acc);border-radius:99px;padding:3px 11px;font-size:14px;min-height:32px}
+.ipa{font-family:"Lucida Sans Unicode","Segoe UI",sans-serif;color:var(--acc)}
+.pos{display:inline-block;font-size:12px;border:1px solid var(--acc2);color:var(--acc2);border-radius:99px;padding:1px 9px}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:1px 9px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.wc{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.wc .w{font-size:21px;font-weight:800}
+.wc .m{margin:6px 0}
+.fam{font-size:13px;color:var(--muted)}
+.quote{font-size:14px;border-left:3px solid var(--acc);padding:6px 10px;margin-top:8px;background:rgba(11,111,184,.06);border-radius:0 6px 6px 0}
+.quote mark{background:none;color:var(--acc);font-weight:700}
+.flip{perspective:1000px;margin:6px auto;max-width:520px}
+.fc{position:relative;height:330px;transition:transform .45s;transform-style:preserve-3d;cursor:pointer}
+.fc.on{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:16px;border:1px solid var(--line);background:var(--panel);box-shadow:0 6px 24px rgba(27,34,48,.08);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;text-align:center}
+.back{transform:rotateY(180deg)}
+.face .w{font-size:34px;font-weight:800}
+@media (prefers-reduced-motion:reduce){.fc{transition:none}}
+.prog{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:6px}
+.bar{height:8px;background:var(--panel2);border-radius:99px;overflow:hidden;border:1px solid var(--line);margin-bottom:14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+.ql{font-size:12px;letter-spacing:1px;color:var(--gold);font-weight:700;text-transform:uppercase}
+.qtext{font-size:19px;margin:10px 0}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{text-align:left;background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:10px;padding:11px 14px;min-height:44px}
+.opt:hover{border-color:var(--acc)}
+.opt.right{border-color:var(--ok);background:rgba(29,138,82,.1)}
+.opt.wrong{border-color:var(--bad);background:rgba(201,55,44,.08)}
+.fb{min-height:24px;margin-top:10px;font-weight:600}.fb.ok{color:var(--ok)}.fb.bad{color:var(--bad)}
+input[type=text]{width:100%;font:inherit;font-size:20px;padding:12px;text-align:center;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px}
+.syl{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.syl .opt{text-align:center;min-width:64px;font-size:18px}
+.big{font-size:40px;font-weight:800;text-align:center;margin:10px 0}
+.center{text-align:center}
+body.home .tabs .lt{display:none}
+.rankbox{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.rank{width:96px;height:96px;border-radius:22px;display:grid;place-items:center;font-size:52px;font-weight:900;color:#fff;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.ladder{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:14px}
+.ladder div{border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center;font-size:12px;color:var(--muted)}
+.ladder div b{display:block;font-size:18px;color:var(--ink)}
+.ladder div.on{border-color:var(--acc);background:rgba(11,111,184,.07)}
+.ladder div.got b{color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.stat{background:var(--panel2);border-radius:10px;padding:10px;text-align:center}.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--muted)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.chip{background:var(--panel);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:6px 14px;min-height:36px}
+.chip.on{border-color:var(--acc);color:var(--acc);background:rgba(11,111,184,.07)}
+.les{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.les .no{width:42px;height:42px;border-radius:10px;background:var(--panel2);display:grid;place-items:center;font-weight:800;color:var(--muted)}
+.les.done .no{background:var(--ok);color:#fff}
+.les h3{margin:0;font-size:17px}
+h3.grp{margin:18px 0 8px;font-size:14px;color:var(--muted);font-weight:700}
+.st{font-size:12px;border-radius:99px;padding:2px 10px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.st.go{border-color:var(--gold);color:var(--gold)}.st.ok{border-color:var(--ok);color:var(--ok)}
+.mini{height:6px;background:var(--panel2);border-radius:99px;overflow:hidden;margin-top:6px;max-width:260px}.mini i{display:block;height:100%;background:var(--acc)}
+.win{border:2px solid var(--ok)}
+@media(max-width:600px){.rankbox{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.ladder{grid-template-columns:repeat(3,minmax(0,1fr))}.les{grid-template-columns:auto minmax(0,1fr)}.les .btn{grid-column:1/-1}}
+.hide{display:none}
+a.say{text-decoration:none;display:inline-flex;align-items:center;color:var(--gold);border-color:rgba(168,101,10,.45)}
+.review li{margin:6px 0}
+.para{font-size:15px;background:var(--panel2);border-radius:10px;padding:12px;margin-top:10px}
+.rd{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start}
+.passage{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;max-height:calc(100vh - 110px);overflow:auto;position:sticky;top:76px}
+.passage h2{font-size:22px;margin:0}.passage .sub{font-style:italic;color:var(--muted);margin:2px 0 14px}
+.passage p{margin:0 0 14px;font-size:16px;line-height:1.7}
+.passage .L{font-weight:800;color:var(--acc);margin-right:6px}
+.passage p.hot{background:rgba(168,101,10,.08);border-radius:8px;box-shadow:0 0 0 8px rgba(168,101,10,.08)}
+.kw{border-bottom:2px solid var(--acc);cursor:pointer;font-weight:600}
+.nohl .kw{border-bottom:none;font-weight:inherit;cursor:text}
+.foot{font-size:13px;color:var(--muted)}
+.para .L{font-weight:700;color:var(--acc);margin-right:6px;font-size:13px}
+.para p{margin:6px 0}
+.tip{position:fixed;z-index:20;max-width:280px;background:var(--ink);color:#fff;border-radius:10px;padding:10px 12px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.tip b{font-size:16px}
+@media(max-width:820px){.rd{grid-template-columns:minmax(0,1fr)}.passage{position:static;max-height:none}}
+@media(max-width:600px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:22px}.face .w{font-size:28px}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="brand">SOLO <span>IELTS</span></div>
+  <div class="tabs">
+    <button data-t="home" class="on">Danh sách bài</button>
+    <button data-t="cards" class="lt">1 · Thẻ từ</button>
+    <button data-t="flash" class="lt">2 · Flashcard</button>
+    <button data-t="quiz" class="lt">3 · Quiz</button>
+    <button data-t="read" class="lt">4 · Nghe hiểu</button>
+    <button id="vbtn">Giọng đọc</button>
+  </div>
+</div>
+<div id="vpanel" class="hide" style="background:var(--panel);border-bottom:1px solid var(--line);padding:14px 16px">
+ <div style="max-width:1180px;margin:auto">
+  <div class="row"><select id="vsel" style="flex:1;min-width:220px;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;font:inherit"></select>
+  <button class="btn" id="vtest">Nghe thử</button></div>
+  <p class="small" id="vq" style="margin:8px 0 4px"></p>
+  <p class="small muted" style="margin:0">Giọng đọc lấy từ máy của người học, nên mỗi máy nghe một khác. Giọng tự nhiên nhất: trên Windows mở bằng <b>Microsoft Edge</b> (giọng Sonia, Libby, Ryan "Natural"); trên iPhone/iPad vào Cài đặt › Trợ năng › Nội dung được đọc › Giọng nói › Tiếng Anh (Vương quốc Anh) và tải giọng "Nâng cao"; trên Android/Chrome chọn giọng "Google UK English". Muốn nghe bản thu người thật, bấm <b>Bản xứ ↗</b> ở mỗi từ để mở Cambridge Dictionary.</p>
+ </div>
+</div>
+<main id="app"></main>
+<script>
+{
+let CT=null,SYNC=null,ST=null,SYNCLBL="";
+let W,FORMS,PASS,RQ,CUR;
+const W1=[
+ {w:"diminutive",p:"adj",ipa:"/dɪˈmɪnjətɪv/",m:"nhỏ bé, tí hon",fam:"diminish (v) giảm bớt",par:"A",q:"Q17",ex:"looking carefully at a [diminutive] corpse",syl:["di","mi","nu","tive"],st:1},
+ {w:"corpse",p:"n",ipa:"/kɔːps/",m:"xác (người, động vật)",fam:"corpse (n) chỉ có dạng danh từ",par:"A",q:"Q17",ex:"this persuaded him the [corpse] was a baby mammoth"},
+ {w:"eerily",p:"adv",ipa:"/ˈɪərəli/",m:"một cách kỳ lạ đến rợn người",fam:"eerie (adj) kỳ quái, rợn người",par:"A",q:"",ex:"It was [eerily] well preserved.",syl:["ee","ri","ly"],st:0},
+ {w:"intact",p:"adj",ipa:"/ɪnˈtækt/",m:"còn nguyên vẹn",fam:"intact (adj); = undamaged",par:"A, E",q:"",ex:"Apart from its missing hair and toenails, it was perfectly [intact].",syl:["in","tact"],st:1},
+ {w:"coincide",p:"v",ipa:"/ˌkəʊɪnˈsaɪd/",m:"trùng khớp, xảy ra cùng lúc (coincide with)",fam:"coincidence (n) · coincidental (adj)",par:"B",q:"Q19",ex:"the extinctions [coincided] with the end of the most recent Ice Age",syl:["co","in","cide"],st:2},
+ {w:"extinct",p:"adj",ipa:"/ɪkˈstɪŋkt/",m:"tuyệt chủng (become extinct)",fam:"extinction (n) sự tuyệt chủng",par:"B",q:"Q19, Q20",ex:"Mammoths became [extinct] between 14,000 and 10,000 years ago",syl:["ex","tinct"],st:1},
+ {w:"die-off",p:"n",ipa:"/ˈdaɪ ɒf/",m:"sự chết hàng loạt",fam:"die off (phrasal v) chết dần hết",par:"B",q:"Q19",ex:"the primary cause of the great [die-off] was the sharp rise in temperature"},
+ {w:"alter",p:"v",ipa:"/ˈɔːltə(r)/",m:"thay đổi, làm biến đổi",fam:"alteration (n) sự thay đổi",par:"B",q:"Q24",ex:"the sharp rise in temperature, which dramatically [altered] the vegetation",syl:["al","ter"],st:0},
+ {w:"vegetation",p:"n",ipa:"/ˌvedʒəˈteɪʃn/",m:"thảm thực vật, cây cỏ",fam:"vegetate (v) · vegetable (n) rau",par:"B",q:"Q24 (đáp án)",ex:"which dramatically altered the [vegetation]",syl:["ve","ge","ta","tion"],st:2},
+ {w:"exploit",p:"v",ipa:"/ɪkˈsplɔɪt/",m:"khai thác, tận dụng",fam:"exploitation (n) sự khai thác",par:"B",q:"Q15",ex:"In addition to [exploiting] mammoths for food",syl:["ex","ploit"],st:1},
+ {w:"dwelling",p:"n",ipa:"/ˈdwelɪŋ/",m:"nơi ở, chỗ ở",fam:"dwell (v) cư ngụ · dweller (n) cư dân",par:"B",q:"Q15",ex:"to make weapons, tools, and even [dwellings]",syl:["dwel","ling"],st:0},
+ {w:"specimen",p:"n",ipa:"/ˈspesɪmən/",m:"mẫu vật",fam:"specimens (n, số nhiều)",par:"C",q:"Q18",ex:"Fisher and Buigues had examined other [specimens] together, including infants",syl:["spe","ci","men"],st:0},
+ {w:"pristine",p:"adj",ipa:"/ˈprɪstiːn/",m:"nguyên sơ, còn như mới",fam:"pristine (adj); = perfect, untouched",par:"C",q:"Q18",ex:"the only flaw in her [pristine] appearance",syl:["pris","tine"],st:0},
+ {w:"flaw",p:"n",ipa:"/flɔː/",m:"khuyết điểm, chỗ hỏng",fam:"flawed (adj) có lỗi · flawless (adj) hoàn hảo",par:"C",q:"Q16",ex:"the only [flaw] in her pristine appearance was a curious dent above the trunk"},
+ {w:"dent",p:"n",ipa:"/dent/",m:"vết lõm",fam:"dent (v) làm lõm · dented (adj)",par:"C, E",q:"Q16",ex:"a possible explanation for the [dent] above her trunk"},
+ {w:"thrive",p:"v",ipa:"/θraɪv/",m:"phát triển mạnh, sinh sôi",fam:"thriving (adj) thịnh vượng, phát triển mạnh",par:"D",q:"Q19",ex:"these animals continued to [thrive], despite the late Pleistocene temperature change"},
+ {w:"telltale",p:"adj",ipa:"/ˈtelteɪl/",m:"(dấu hiệu) để lộ ra, rõ ràng",fam:"telltale sign / evidence",par:"D",q:"Q25",ex:"the tusks often revealed [telltale] evidence of human hunting",syl:["tell","tale"],st:0},
+ {w:"grazing",p:"n",ipa:"/ˈɡreɪzɪŋ/",m:"việc gặm cỏ, ăn cỏ",fam:"graze (v) gặm cỏ",par:"D",q:"Q23",ex:"when they should have been at their peak after summer [grazing]",syl:["gra","zing"],st:0},
+ {w:"stockpile",p:"v",ipa:"/ˈstɒkpaɪl/",m:"tích trữ (số lượng lớn)",fam:"stockpile (n) kho dự trữ",par:"D",q:"Q23",ex:"humans would have been most eager to [stockpile] meat for the coming winter",syl:["stock","pile"],st:0},
+ {w:"undergo",p:"v",ipa:"/ˌʌndəˈɡəʊ/",m:"trải qua (kiểm tra, thay đổi)",fam:"underwent (quá khứ) · undergone (V3)",par:"E",q:"",ex:"transported to Japan to [undergo] a CT scan",syl:["un","der","go"],st:2},
+ {w:"sediment",p:"n",ipa:"/ˈsedɪmənt/",m:"trầm tích, lớp cặn (đất, cát)",fam:"sedimentary (adj) thuộc trầm tích",par:"E",q:"Q16",ex:"her throat, mouth, and windpipe were filled with dense [sediment]",syl:["se","di","ment"],st:0},
+ {w:"frantically",p:"adv",ipa:"/ˈfræntɪkli/",m:"một cách cuống cuồng, điên cuồng",fam:"frantic (adj) cuống cuồng",par:"E",q:"Q16",ex:"If she was [frantically] fighting for breath",syl:["fran","ti","cal","ly"],st:0},
+ {w:"inhale",p:"v",ipa:"/ɪnˈheɪl/",m:"hít vào",fam:"inhalation (n) · trái nghĩa: exhale",par:"E",q:"Q16",ex:"[inhaled] convulsively",syl:["in","hale"],st:1},
+ {w:"shed",p:"v",ipa:"/ʃed/",m:"hé lộ (bí mật); rũ bỏ — shed light on: làm sáng tỏ",fam:"shed – shed – shed (bất quy tắc)",par:"F",q:"",ex:"Lyuba has begun to [shed] the secrets of her short life"},
+ {w:"migrate",p:"v",ipa:"/maɪˈɡreɪt/",m:"di cư",fam:"migration (n) · migrant (n)",par:"F",q:"Q26",ex:"another population [migrating] to Siberia from North America",syl:["mi","grate"],st:1}
+];
+const F1=[
+ ["The ___ of the two events surprised researchers.","coincidence",["coincide","coincidence","coincidental"]],
+ ["Climate change may have led to the ___ of the mammoth.","extinction",["extinct","extinction","extinguish"]],
+ ["The rise in temperature caused major ___ to the landscape.","alterations",["alter","alterations","alternative"]],
+ ["The ___ of animals for food was common among early humans.","exploitation",["exploit","exploitation","exploitative"]],
+ ["Early humans would ___ in caves during the coldest months.","dwell",["dwell","dwelling","dweller"]],
+ ["Apart from one small dent, the body was almost ___.","flawless",["flaw","flawed","flawless"]],
+ ["North America once had a ___ population of mammoths.","thriving",["thrive","thriving","thrived"]],
+ ["She made a ___ attempt to breathe.","frantic",["frantic","frantically","frantics"]],
+ ["The ___ of animals from North America changed the population in Siberia.","migration",["migrate","migration","migratory"]],
+ ["Deep ___ of sand can block the airways.","inhalation",["inhale","inhalation","inhaled"]],
+ ["There was an ___ silence in the empty museum.","eerie",["eerie","eerily","eeriness"]],
+ ["In summer, mammoths would ___ on the open grasslands.","graze",["graze","grazing","grazer"]],
+ ["The specimen ___ several tests last year.","underwent",["undergo","underwent","undergone"]],
+ ["Interest in mammoths has not ___ over the years.","diminished",["diminutive","diminished","diminish"]],
+ ["Layers of ___ rock often contain fossils.","sedimentary",["sediment","sedimentary","sedimented"]],
+ ["Scientists hope the find will ___ light on why mammoths died out.","shed",["shed","shedding","sheds"]]
+];
+const POSN={n:"danh từ (n)",v:"động từ (v)",adj:"tính từ (adj)",adv:"trạng từ (adv)"};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const quote=x=>esc(x.ex).replace(/\[(.+?)\]/,"<mark>$1</mark>");
+let voices=[];let VKEY="solo-voice";let chosen=null;try{chosen=localStorage.getItem(VKEY);}catch(e){}
+function vScore(v){const n=v.name.toLowerCase(),l=(v.lang||"").replace("_","-");let s=0;
+ if(l==="en-GB")s+=40;else if(l==="en-US")s+=20;else if(l.startsWith("en"))s+=5;
+ if(/natural|neural/.test(n))s+=60;if(/premium|enhanced/.test(n))s+=50;if(/online/.test(n))s+=20;if(/google/.test(n))s+=30;if(/siri/.test(n))s+=30;
+ if(/sonia|libby|ryan|maisie|thomas|serena|daniel|kate|oliver|arthur/.test(n))s+=10;
+ if(/compact|espeak|robot|zarvox|whisper|bad news|bells|trinoids|albert|jester|superstar|bubbles|cellos|organ/.test(n))s-=80;return s;}
+function enVoices(){return voices.filter(v=>(v.lang||"").toLowerCase().replace("_","-").startsWith("en")).sort((a,b)=>vScore(b)-vScore(a));}
+function curVoice(){const L=enVoices();return L.find(v=>v.name===chosen)||L[0]||null;}
+const lv=()=>{voices=speechSynthesis.getVoices();fillVoices();};
+if("speechSynthesis" in window){lv();speechSynthesis.onvoiceschanged=lv;}
+function speak(t,r){const c=chosen||"";if(CT&&(c===""||c.startsWith("claude:"))){try{speechSynthesis.cancel();}catch(e){}
+ const o={language:"en",rate:Math.min(1.5,Math.max(0.7,r?r+0.1:1))};if(c.slice(7))o.voice=c.slice(7);CT.speak(String(t).slice(0,2000),o).catch(()=>bSpeak(t,r));return;}bSpeak(t,r);}
+function bSpeak(t,r){if(!("speechSynthesis" in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);
+ const v=curVoice();if(v){u.voice=v;u.lang=v.lang;}else u.lang="en-GB";u.rate=r||0.9;speechSynthesis.speak(u);}
+function fillVoices(){const sel=document.getElementById("vsel");if(!sel)return;const L=enVoices();const c=curVoice();
+ const useC=CT&&(!chosen||chosen.startsWith("claude:"));
+ const cl=CT?[["claude:","Giọng Claude (tự nhiên, mặc định)"],["claude:buttery","Giọng Claude · Buttery"],["claude:airy","Giọng Claude · Airy"],["claude:glassy","Giọng Claude · Glassy"],["claude:rounded","Giọng Claude · Rounded"]].map(([v,n])=>`<option value="${v}" ${useC&&(chosen||"claude:")===v?"selected":""}>${n}</option>`).join(""):"";
+ sel.innerHTML=cl+(L.length?L.map(v=>`<option value="${esc(v.name)}" ${!useC&&c&&v.name===c.name?"selected":""}>${esc(v.name)} · ${esc(v.lang)}${vScore(v)>=80?" · tự nhiên":""}</option>`).join(""):(cl?"":"<option>Máy này chưa có giọng tiếng Anh</option>"));
+ if(useC){const q=document.getElementById("vq");if(q)q.textContent="Đang dùng giọng Claude: tự nhiên, giống nhau trên mọi máy.";return;}
+ const q=document.getElementById("vq");if(q)q.textContent=c?(vScore(c)>=80?"Đang dùng giọng chất lượng cao.":"Máy này chỉ có giọng đọc cơ bản. Xem gợi ý bên dưới để có giọng tự nhiên hơn."):"";}
+const dict=w=>"https://dictionary.cambridge.org/dictionary/english/"+encodeURIComponent(w.toLowerCase());
+const native=w=>`<a class="say" href="${dict(w)}" target="_blank" rel="noopener" title="Nghe bản thu người bản xứ trên Cambridge Dictionary">Bản xứ ↗</a>`;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-say]");if(b){e.stopPropagation();speak(b.dataset.say);}});
+let PR={};try{PR=JSON.parse(localStorage.getItem("solo-listen-progress")||"{}")||{};}catch(e){}
+try{const old=JSON.parse(localStorage.getItem("solo-mammoth")||"null");if(old&&!PR.t1p2)PR.t1p2={known:old,quiz:false,read:false,done:false};}catch(e){}
+const prog=id=>PR[id]=PR[id]||{known:{},quiz:false,read:false,done:false};
+let known={};
+const saveK=()=>{try{localStorage.setItem("solo-listen-progress",JSON.stringify(PR));}catch(e){}pushSync();};
+function pushSync(){if(!SYNC)return;clearTimeout(ST);ST=setTimeout(()=>{SYNC.q=SYNC.q.then(()=>SYNC.ref.set({p:JSON.parse(JSON.stringify(PR))})).catch(()=>{});},700);}
+function setSync(t){SYNCLBL=t;const e=document.getElementById("sync");if(e)e.textContent=t;}
+const LEVELS=[["E",0],["D",20],["C",50],["B",100],["A",200],["S",300]];
+const doneCount=()=>Object.values(PR).filter(x=>x.done).length;
+function level(n){let cur=LEVELS[0],nx=null;LEVELS.forEach((l,i)=>{if(n>=l[1]){cur=l;nx=LEVELS[i+1]||null;}});return{cur,nx};}
+function checkDone(){const g=prog(CUR.id);if(g.done||!g.quiz||!g.read)return false;const before=level(doneCount()).cur[0];g.done=true;saveK();return {up:level(doneCount()).cur[0]!==before};}
+
+let tab="cards";
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t));
+function go(t){if(t!=="home"&&!CUR)t="home";tab=t;document.body.classList.toggle("home",t==="home");document.getElementById("app").classList.toggle("narrow",t!=="read");document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x.dataset.t===t));
+ if("speechSynthesis" in window)speechSynthesis.cancel();if(CT)try{CT.stop();}catch(e){}({home,cards,flash,quiz,read})[t]();window.scrollTo(0,0);}
+
+/* 1. cards */
+function cards(){$("#app").innerHTML=`<div class="panel"><h1>${esc(CUR.title)}</h1>
+ <p class="muted">${esc(CUR.src)} · ${W.length} từ và cụm từ lấy từ lời thoại vùng đáp án. Mỗi thẻ ghi Part và câu trích trong lời thoại.</p>
+ <div class="steps">${[["Bước 1","Đọc thẻ, bấm Nghe và đọc theo 3 lần"],["Bước 2","Flashcard: tự nhớ nghĩa, lật thẻ kiểm tra"],["Bước 3","Quiz: nghĩa, dạng từ, phát âm, chính tả"],["Bước 4","Nghe hiểu: câu hỏi thật của đề, có lời thoại"]].map((s,i)=>`<button class="step" data-go="${["cards","flash","quiz","read"][i]}"><b>${s[0]}</b>${s[1]}</button>`).join("")}</div></div>
+ <div class="cards">${W.map(x=>`<div class="wc"><div class="row" style="justify-content:space-between"><span class="w">${esc(x.w)}</span><span class="row" style="gap:6px"><button class="say" data-say="${esc(x.w)}">▶ Nghe</button>${native(x.w)}</span></div>
+  <div><span class="ipa">${esc(x.ipa)}</span> <span class="pos">${POSN[x.p]}</span></div><div class="m">${esc(x.m)}</div>${x.fam?`<div class="fam">Họ từ: ${esc(x.fam)}</div>`:""}
+  ${x.ex?`<div class="quote">${quote(x)}</div>`:""}<div class="small muted" style="margin-top:6px">${esc(x.par)}${x.q?` · <span class="tag">${x.q}</span>`:""}</div></div>`).join("")}</div>`;
+ document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>go(b.dataset.go));}
+
+/* 2. flashcards */
+let FL=null;
+function flash(){const left=W.filter(x=>!known[x.w]);
+ FL={q:sh(left.length?left:W),i:0};fNext();}
+function fNext(){const n=W.filter(x=>known[x.w]).length;
+ if(FL.i>=FL.q.length){const left=W.filter(x=>!known[x.w]).length;
+  $("#app").innerHTML=`<div class="panel center"><h2>${left?`Còn ${left} từ chưa nhớ`:"Bạn đã nhớ cả ${W.length} từ"}</h2><p class="muted">${left?"Lật lại những từ chưa nhớ trước khi làm quiz.":"Sang bước 3 để làm quiz."}</p>
+  <div class="row" style="justify-content:center">${left?`<button class="btn" id="again">Ôn lại từ chưa nhớ</button>`:""}<button class="btn" id="reset">Làm lại cả ${W.length} thẻ</button><button class="btn pri" id="toq">Làm quiz</button></div></div>`;
+  if(left)$("#again").onclick=flash;$("#reset").onclick=()=>{Object.keys(known).forEach(k=>delete known[k]);saveK();flash();};$("#toq").onclick=()=>go("quiz");return;}
+ const x=FL.q[FL.i];
+ $("#app").innerHTML=`<div class="panel"><div class="prog"><span>Thẻ ${FL.i+1}/${FL.q.length}</span><span>Đã nhớ ${n}/${W.length}</span></div><div class="bar"><i style="width:${n/W.length*100}%"></i></div>
+ <div class="flip"><div class="fc" id="fc"><div class="face"><div class="w">${esc(x.w)}</div><div class="ipa" style="margin:8px 0">${esc(x.ipa)}</div><button class="say" data-say="${esc(x.w)}">▶ Nghe</button><p class="muted small" style="margin-top:18px">Nghĩa là gì? Từ loại gì? Nghĩ xong bấm vào thẻ để lật.</p></div>
+ <div class="face back"><span class="pos">${POSN[x.p]}</span><div style="font-size:22px;font-weight:700;margin:10px 0">${esc(x.m)}</div><div class="fam">${esc(x.fam)}</div>${x.ex?`<div class="quote" style="text-align:left">${quote(x)}</div>`:""}<div style="margin-top:10px" onclick="event.stopPropagation()">${native(x.w)}</div></div></div></div>
+ <div class="row" style="justify-content:center;margin-top:14px"><button class="btn" id="no">Chưa nhớ</button><button class="btn pri" id="yes">Đã nhớ</button></div></div>`;
+ speak(x.w);$("#fc").onclick=()=>$("#fc").classList.toggle("on");
+ $("#yes").onclick=()=>{known[x.w]=1;saveK();FL.i++;fNext();};
+ $("#no").onclick=()=>{delete known[x.w];saveK();FL.q.push(x);FL.i++;if(FL.q.length>60)FL.q.length=60;fNext();};}
+
+/* 3. quiz */
+let QZ=null;
+function buildQuiz(){const qs=[];const pick=sh(W);
+ pick.slice(0,8).forEach(x=>{qs.push({k:"Nghĩa",html:`<div class="big">${esc(x.w)}</div><div class="center"><button class="say" data-say="${esc(x.w)}">▶ Nghe</button></div>`,opts:sh([x.m,...sh(W.filter(y=>y!==x)).slice(0,3).map(y=>y.m)]),a:x.m,w:x});});
+ formQs().slice(0,5).forEach(f=>qs.push(f));
+ sh(W.filter(x=>x.syl)).slice(0,3).forEach(x=>qs.push({k:"Trọng âm",html:`<div class="qtext">Trọng âm của <b>${esc(x.w)}</b> rơi vào âm tiết nào?</div><p class="small muted">Nghe rồi chọn âm tiết được nhấn.</p><div class="center"><button class="say" data-say="${esc(x.w)}">▶ Nghe</button></div>`,opts:x.syl.map((s,i)=>i+": "+s),a:x.st+": "+x.syl[x.st],syl:true,w:x}));
+ sh(W).slice(0,2).forEach(x=>qs.push({k:"Nghe chọn từ",html:`<div class="qtext">Bấm nghe và chọn từ bạn nghe được.</div><div class="center"><button class="btn pri" data-say="${esc(x.w)}">▶ Nghe</button></div>`,opts:sh([x.w,...sh(W.filter(y=>y!==x)).slice(0,3).map(y=>y.w)]),a:x.w,auto:x.w}));
+ sh(W).slice(0,2).forEach(x=>qs.push({k:"Chính tả",html:`<div class="qtext">Nghe và viết lại từ.</div><div class="center"><button class="btn pri" data-say="${esc(x.w)}">▶ Nghe</button> <span class="muted small">Gợi ý: ${esc(x.m)}</span></div>`,type:true,a:x.w,auto:x.w}));
+ return sh(qs);}
+function formQs(){if(FORMS&&FORMS.length)return sh(FORMS).map(f=>({k:"Dạng từ",html:`<div class="qtext">${esc(f[0])}</div>`,opts:sh(f[2]),a:f[1]}));
+ const out=[];sh(W.filter(x=>x.forms&&x.forms.length)).forEach(x=>{const [f,p]=x.forms[Math.random()*x.forms.length|0];
+  let o=[f,x.w,...x.forms.map(y=>y[0])];sh(W.filter(y=>y!==x&&y.forms&&y.forms.length)).slice(0,3).forEach(y=>o.push(y.forms[0][0]));
+  o=[...new Set(o)].filter(v=>v===f||v.toLowerCase()!==f.toLowerCase());const opts=sh([f,...sh(o.filter(v=>v!==f)).slice(0,3)]);
+  out.push({k:"Dạng từ",html:`<div class="qtext">Dạng <b>${POSN[p]||p}</b> của <b>${esc(x.w)}</b> (${POSN[x.p]||x.p}) là gì?</div>`,opts,a:f});});return out;}
+function quiz(){QZ={q:buildQuiz(),i:0,ok:0,wrong:[]};qNext();}
+function qNext(){const Q=QZ.q[QZ.i];if(!Q)return qEnd();
+ $("#app").innerHTML=`<div class="panel"><div class="prog"><span>Câu ${QZ.i+1}/${QZ.q.length}</span><span>Đúng ${QZ.ok}</span></div><div class="bar"><i style="width:${QZ.i/QZ.q.length*100}%"></i></div>
+ <div class="ql">${Q.k}</div>${Q.html}${Q.type?`<input type="text" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" style="margin-top:12px" placeholder="Gõ từ bạn nghe được">`:`<div class="${Q.syl?"syl":"opts"}">${Q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(Q.syl?o.split(": ")[1]:o)}</button>`).join("")}</div>`}
+ <div class="fb" id="fb"></div><div class="row" style="justify-content:flex-end;margin-top:8px" id="ctl">${Q.type?`<button class="btn pri" id="ck">Kiểm tra</button>`:""}</div></div>`;
+ if(Q.auto)speak(Q.auto);
+ const done=(ok,given)=>{if(ok)QZ.ok++;else QZ.wrong.push({Q,given});const fb=$("#fb");fb.className="fb "+(ok?"ok":"bad");
+  fb.innerHTML=ok?"Chính xác!":`Đáp án: ${esc(Q.syl?Q.a.split(": ")[1]:Q.a)}${Q.w?` · ${esc(Q.w.w)} ${esc(Q.w.ipa)} ${native(Q.w.w)}`:""}`;
+  $("#ctl").innerHTML=`<button class="btn pri" id="nx">${QZ.i+1<QZ.q.length?"Câu tiếp":"Xem kết quả"}</button>`;$("#nx").onclick=()=>{QZ.i++;qNext();};$("#nx").focus();};
+ if(Q.type){const inp=$("#inp");inp.focus();const ck=()=>{const v=inp.value.trim().toLowerCase();if(!v)return;inp.disabled=true;done(v===Q.a.toLowerCase(),inp.value);};
+  $("#ck").onclick=ck;inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();ck();}};}
+ else document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(b.dataset.d)return;document.querySelectorAll(".opt").forEach(o=>{o.dataset.d=1;if(Q.opts[o.dataset.i]===Q.a)o.classList.add("right");});
+  const ok=Q.opts[b.dataset.i]===Q.a;if(!ok)b.classList.add("wrong");done(ok,Q.opts[b.dataset.i]);});}
+function qEnd(){const n=QZ.q.length,p=Math.round(QZ.ok/n*100);if(p>=80){prog(CUR.id).quiz=true;saveK();}
+ $("#app").innerHTML=`<div class="panel center"><div class="ql">Kết quả quiz</div><div class="big">${QZ.ok}/${n}</div><p>${p>=80?"Đạt. Sang bước 4 để kiểm tra đọc hiểu.":"Chưa đạt 80%. Ôn lại các từ sai rồi làm lượt mới."}</p>
+ ${QZ.wrong.length?`<div style="text-align:left"><h2>Câu sai</h2><ul class="review">${QZ.wrong.map(r=>`<li><b>${r.Q.k}:</b> đáp án <b>${esc(r.Q.syl?r.Q.a.split(": ")[1]:r.Q.a)}</b>${r.Q.w?` (${esc(r.Q.w.w)})`:""} · bạn chọn: ${esc(r.Q.syl?String(r.given).split(": ")[1]:r.given)}</li>`).join("")}</ul></div>`:""}
+ <div class="row" style="justify-content:center"><button class="btn" id="again">Làm lượt mới</button><button class="btn pri" id="tor">Sang đọc hiểu</button></div></div>`;
+ $("#again").onclick=quiz;$("#tor").onclick=()=>go("read");}
+
+/* 4. reading */
+const P1=[
+ ["A","On a May morning in 2007, on the Yamal Peninsula in northwestern Siberia, a Nenets reindeer herder named Yuri Khudi stood on a sandbar on the Yuribey River, looking carefully at a diminutive corpse. Although he'd never seen such an animal before, Khudi had seen many mammoth tusks, the thick corkscrew shafts that his people found each summer, and this persuaded him the corpse was a baby mammoth. It was eerily well preserved. Apart from its missing hair and toenails, it was perfectly intact. Khudi realised the find might be significant and he knew he couldn't just return home and forget all about it. He therefore decided to travel to the small town of Yar Sale to consult an old friend named Kirill Serotetto. His friend took him to meet the director of the local museum, who persuaded the local authorities to fly Khudi and Serotetto back to the Yuribey River to collect the baby mammoth."],
+ ["B","Mammoths became extinct between 14,000 and 10,000 years ago and since the extinctions coincided with the end of the most recent Ice Age, many researchers believe that the primary cause of the great die-off was the sharp rise in temperature, which dramatically altered the vegetation. 'We have strong evidence that the temperature rise played a significant part in their extinction,' says Adrian Lister, a palaeontologist and mammoth expert at London's Natural History Museum. 'In Eurasia, the timing of the two events matches closely.' The extinctions also coincided, however, with the arrival of modern humans. In addition to exploiting mammoths for food, they used their bones and tusks to make weapons, tools, and even dwellings. Some scientists believe humans were as much to blame as the temperature rise for the great die-off. Some say they caused it."],
+ ["C","The body of the baby mammoth was eventually sent to the St Petersburg Zoological Museum in Russia. Alexei Tikhonov, the museum's director, was one of the first scientists to view the baby, a female. According to Tikhonov, Khudi had rescued 'the best preserved mammoth to come down to us from the Ice Age', and he gratefully named her Lyuba, after Khudi's wife. Tikhonov knew that no-one would be more excited by the find than Dan Fisher, an American colleague at the University of Michigan who had spent 30 years researching the lives of mammoths. Tikhonov invited Fisher, along with Bernard Buigues, a French mammoth hunter, to come and view the baby mammoth. Fisher and Buigues had examined other specimens together, including infants, but these had been in a relatively poor state. Lyuba was another story entirely. Other than the missing hair and toenails, the only flaw in her pristine appearance was a curious dent above the trunk."],
+ ["D","Fisher was particularly excited about one specific part of Lyuba's anatomy: her milk tusks. Through his career, Fisher has taken hundreds of tusk samples. Most of these came from the Great Lakes region of North America, and his research showed that these animals continued to thrive, despite the late Pleistocene* temperature change. On the other hand, to Fisher the tusks often revealed telltale evidence of human hunting. His samples frequently came from animals that had died in the autumn, when they should have been at their peak after summer grazing, and less likely to die of natural causes, but also when humans would have been most eager to stockpile meat for the coming winter. He has done limited work in Siberia, but his analysis of tusks from Wrangel Island, off the coast of Siberia, suggests the same conclusion."],
+ ["E","In December 2007, Buigues arranged for the specimen to be transported to Japan to undergo a CT scan by Naoki Suzuki of the Jikei University School of Medicine. The test confirmed her skeleton was undamaged, and her internal organs seemed largely intact. It also showed that the end of her trunk, and her throat, mouth, and windpipe were filled with dense sediment. Six months later, in a laboratory in St Petersburg, Fisher, Buigues, Suzuki, Tikhonov and other colleagues began a three-day series of tests on Lyuba. During these, Fisher noted a dense mix of clay and sand in her trunk, mouth and throat, which had been indicated earlier by the scan. In fact, the sediment in Lyuba's trunk was packed so tightly that Fisher saw it as a possible explanation for the dent above her trunk. If she was frantically fighting for breath and inhaled convulsively, perhaps a partial vacuum was created in the base of her trunk, which would have flattened surrounding soft tissue. To Fisher, the circumstances of Lyuba's death were clear: she had asphyxiated. Suzuki, however, proposed a different interpretation, seeing more evidence for drowning than asphyxiation."],
+ ["F","Studies are ongoing, but Lyuba has begun to shed the secrets of her short life and some clues to the fate of her kind. Her good general health was shown in the record of her dental development, a confirmation for Fisher that dental research is useful for evaluating health and thus key to investigating the causes of mammoth extinction. Analysis of her well-preserved DNA has revealed that she belonged to a distinct population of Mammuthus primigenius and that, soon after her time, another population migrating to Siberia from North America would take their place. Finally, Lyuba's premolars and tusks revealed that she had been born in late spring and was only a month old when she died."]
+];
+const R1=[
+ {q:"According to Fisher, why was there a dent above Lyuba's trunk?",
+  o:["It was damaged when the body was sent to Japan.","Sediment packed in her trunk created a partial vacuum when she inhaled frantically.","Early humans hunted her with weapons made from tusks.","Her trunk was flattened during the CT scan."],a:1,par:"E",
+  ex:"Đoạn E: the sediment in Lyuba's trunk was packed so tightly… If she was <b>frantically</b> fighting for breath and <b>inhaled</b> convulsively, perhaps a partial vacuum was created… Từ cần hiểu: <b>dent, sediment, frantically, inhale</b>."},
+ {q:"Why does Fisher believe that mammoths dying in autumn is evidence of human hunting?",
+  o:["Autumn was when the vegetation changed most dramatically.","Mammoths usually migrated to North America in autumn.","They should have been healthy after summer grazing, and humans wanted to stockpile meat for winter.","Most specimens found in autumn were still intact."],a:2,par:"D",
+  ex:"Đoạn D: animals died in the autumn, when they should have been at their peak after summer <b>grazing</b>… when humans would have been most eager to <b>stockpile</b> meat. Từ cần hiểu: <b>telltale, grazing, stockpile</b>."}
+];
+const surf=x=>{const m=(x.ex||"").match(/\[(.+?)\]/);return m?m[1]:x.w;};
+function passageHTML(){const done=new Set();
+ return PASS.map(([L,t])=>{let h=esc(t);
+  W.forEach((x,i)=>{if(done.has(i))return;const f=esc(surf(x));const re=new RegExp("\\b"+f.replace(/[-]/g,"\\-")+"\\b");
+   if(re.test(h)){h=h.replace(re,`<span class="kw" data-k="${i}">${f}</span>`);done.add(i);}});
+  return `<p data-p="${L}"><span class="L">${L}</span>${h}</p>`;}).join("");}
+
+function segHTML(segs){const done=new Set();return segs.map(([a,b,t])=>{let h=esc(t);
+  W.forEach((x,i)=>{if(done.has(i))return;const f=esc(surf(x));const re=new RegExp("(^|[^A-Za-z])("+f.replace(/[.*+?^${}()|[\]\\-]/g,"\\$&")+")(?![A-Za-z])");
+   if(re.test(h)){h=h.replace(re,(m0,p1,p2)=>p1+`<span class="kw" data-k="${i}">${p2}</span>`);done.add(i);}});
+  return `<p><span class="L">${a==null?"":Math.floor(a/60)+":"+String(a%60).padStart(2,"0")}</span>${h}</p>`;}).join("");}
+const fmt=s=>Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function segsIn(t0,t1){const out=[];Object.values(CUR.trans).forEach(ss=>ss.forEach(s=>{if(s[0]!=null&&s[1]>=t0&&s[0]<=t1)out.push(s);}));return out;}
+const normA=v=>v.toLowerCase().replace(/[’']/g,"'").replace(/[^a-z0-9:.' ]+/g," ").replace(/\s+/g," ").trim();
+function read(){let i=0,ok=0;const src=CUR.audio||"";
+ const parts=Object.entries(CUR.trans).map(([sec,ss])=>{const t=ss.filter(x=>x[0]!=null);return [sec,t.length?t[0][0]:0];});
+ $("#app").innerHTML=`<div class="rd"><div class="passage" id="pass"><div class="ql">${esc(CUR.src)}</div><h2>${esc(CUR.title)}</h2>${CUR.sub?`<div class="sub">${esc(CUR.sub)}</div>`:""}
+  <div class="para ${src?"":"hide"}" style="margin:0 0 12px"><b>Audio của đề</b><span class="small muted" id="an"></span>
+   <audio id="au" controls preload="metadata" style="width:100%;margin-top:8px" ${src?`src="${esc(src)}"`:""}></audio>
+   <div class="row" style="margin-top:6px">${parts.map(([sec,t])=>`<button class="chip" data-jump="${t}">Nghe cả Part ${sec} (từ ${fmt(t)})</button>`).join("")}</div></div>
+  <label class="small muted" style="display:block;margin-bottom:10px"><input type="checkbox" id="showT"> Hiện toàn bộ lời thoại (nên làm câu hỏi trước rồi mới xem)</label>
+  <div id="ptext" class="hide">${Object.entries(CUR.trans).map(([sec,ss])=>`<h3 style="margin:14px 0 6px">Section ${sec}</h3>`+segHTML(ss.filter(x=>x[0]!=null))).join("")}</div></div>
+  <div id="qcol"></div></div>`;
+ const au=$("#au");let stopAt=null,AUDOK=!!src;au.ontimeupdate=()=>{if(stopAt!=null&&au.currentTime>=stopAt){au.pause();stopAt=null;}};
+ au.onerror=()=>{if(!src)return;AUDOK=false;$("#an").textContent=" · không mở được audio, dùng máy đọc thay";document.querySelectorAll(".needA").forEach(b=>b.disabled=true);};
+ document.querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{stopAt=null;au.playbackRate=1;au.currentTime=+b.dataset.jump;au.play().catch(()=>{});});
+ $("#showT").onchange=e=>$("#ptext").classList.toggle("hide",!e.target.checked);
+ const bindKw=root=>root.querySelectorAll(".kw").forEach(k=>k.onclick=ev=>{ev.stopPropagation();const x=W[k.dataset.k];
+  let t=document.querySelector(".tip");if(!t){t=document.createElement("div");t.className="tip";document.body.appendChild(t);}
+  t.innerHTML=`<b>${esc(x.w)}</b> <span style="opacity:.8">${esc(x.ipa)} · ${x.p}</span><br>${esc(x.m)}`;
+  const r=k.getBoundingClientRect();t.style.left=Math.min(r.left,innerWidth-300)+"px";t.style.top=(r.bottom+8)+"px";speak(x.w);});
+ bindKw($("#ptext"));
+ document.addEventListener("click",()=>{const t=document.querySelector(".tip");if(t)t.remove();});
+ const playOrig=(t0,t1,rate)=>{if(!AUDOK)return playTTS(t0,t1);au.playbackRate=rate||1;au.currentTime=Math.max(0,t0);stopAt=t1;au.play().catch(()=>playTTS(t0,t1));};
+ const playTTS=(t0,t1)=>speak(segsIn(t0,t1).map(s=>s[2]).join(" "),0.95);
+ const show=()=>{const r=RQ[i];
+ if(!r){const g=prog(CUR.id);if(ok===RQ.length){g.read=true;saveK();}const fin=checkDone();const L=level(doneCount());
+  $("#qcol").innerHTML=`<div class="panel center ${fin?"win":""}"><div class="ql">Nghe hiểu</div><div class="big">${ok}/${RQ.length}</div><p>${ok===RQ.length?"Bạn đã nghe ra đáp án. Giờ làm lại cả Part trong đề để kiểm tra.":"Nghe lại đoạn ở câu sai, đọc lời thoại và chú ý các từ được gạch chân, rồi làm lại."}</p>
+  ${fin?`<h2>Hoàn thành bài nghe!</h2><p>${doneCount()}/300 bài · ${fin.up?`<b>Lên cấp ${L.cur[0]}!</b>`:`Cấp ${L.cur[0]}`}</p>`:(g.done?"":`<p class="small muted">${[!g.quiz?"đạt quiz từ 80%":"",!g.read?"trả lời đúng hết câu nghe":""].filter(Boolean).join(" và ").replace(/^./,c=>"Để hoàn thành bài: "+c)}</p>`)}
+  <div class="row" style="justify-content:center"><button class="btn" id="rr">Làm lại</button><button class="btn pri" id="bk">Về danh sách bài</button></div></div>`;$("#rr").onclick=read;$("#bk").onclick=()=>go("home");return;}
+ const LT="ABCDEFGHIJ";let body="";
+ if(r.type==="mcq")body=`<div class="opts">${r.o.map((o,j)=>`<button class="opt" data-j="${j}">${LT[j]}. ${esc(o)}</button>`).join("")}</div>`;
+ else if(r.type==="fill")body=`<input type="text" id="fin" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Điền đáp án" style="margin-top:10px">`;
+ else body=`<div class="small muted" style="margin:8px 0">${r.o.map((o,j)=>`${LT[j]}. ${esc(o.replace(/^[A-J][.)]?\s+/,""))}`).join(" · ")}</div>`+r.items.map((it,j)=>`<div class="row" style="margin:8px 0;justify-content:space-between"><span>${esc(it)}</span><select data-m="${j}" style="font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink)"><option value="">—</option>${r.o.map((o,k)=>`<option value="${k}">${LT[k]}</option>`).join("")}</select></div>`).join("");
+ $("#qcol").innerHTML=`<div class="panel"><div class="prog"><span>Câu ${i+1}/${RQ.length} · câu ${esc(r.n)} trong đề</span><span>${fmt(r.c0??r.t0)}–${fmt(r.c1??r.t1)}</span></div><div class="ql">${r.type==="mcq"?"Trắc nghiệm":r.type==="fill"?"Điền từ":"Nối"}</div>
+ <div class="row" style="margin:8px 0"><button class="btn pri needA" id="po">▶ Nghe đoạn có đáp án (${Math.round((r.c1??r.t1)-(r.c0??r.t0))} giây)</button><button class="btn needA" id="ps">▶ Nghe chậm 0.85×</button><button class="btn ${src||r.clip?"hide":""}" id="pt">▶ Máy đọc đoạn này</button></div>
+ <div class="qtext">${esc(r.q||"")}</div>${body}<div class="fb" id="fb"></div><div id="more"></div>
+ <div class="row" style="justify-content:flex-end;margin-top:8px" id="ctl">${r.type==="mcq"?"":`<button class="btn pri" id="ck">Kiểm tra</button>`}</div></div>`;
+ const C0=r.c0??r.t0,C1=r.c1??r.t1;
+ const playClip=rate=>{const a=window._clipA||(window._clipA=new Audio());if(a.dataset.src!==r.n+CUR.id){a.src=r.clip;a.dataset.src=r.n+CUR.id;}a.currentTime=0;a.playbackRate=rate||1;a.play().catch(()=>playTTS(C0,C1));};
+ $("#po").onclick=()=>r.clip?playClip(1):playOrig(C0,C1);$("#ps").onclick=()=>r.clip?playClip(0.85):playOrig(C0,C1,0.85);$("#pt").onclick=()=>playTTS(C0,C1);
+ if(r.clip)$("#pt").classList.add("hide");else if(!AUDOK)document.querySelectorAll(".needA").forEach(b=>b.disabled=true);
+ const finish=good=>{if(good)ok++;$("#fb").className="fb "+(good?"ok":"bad");
+  let ans=r.type==="mcq"?LT[r.a]+". "+r.o[r.a]:r.type==="fill"?r.a[0]:r.items.map((it,j)=>it+" → "+LT[r.a[j]]).join("; ");
+  $("#fb").innerHTML=good?"Chính xác!":"Chưa đúng. Đáp án: "+esc(ans);
+  $("#more").innerHTML=`<div class="para">${r.ex||""}</div><div class="para"><div class="small muted">Lời thoại quanh đáp án (${fmt(C0)}–${fmt(C1)})</div>${segHTML(segsIn(C0,C1))}</div>`;bindKw($("#more"));
+  $("#ctl").innerHTML=`<button class="btn pri" id="nx">${i<RQ.length-1?"Câu tiếp":"Xem kết quả"}</button>`;$("#nx").onclick=()=>{i++;show();};};
+ if(r.type==="mcq")document.querySelectorAll("#qcol .opt").forEach(b=>b.onclick=()=>{if(b.dataset.d)return;document.querySelectorAll("#qcol .opt").forEach(o=>{o.dataset.d=1;if(+o.dataset.j===r.a)o.classList.add("right");});
+  const good=+b.dataset.j===r.a;if(!good)b.classList.add("wrong");finish(good);});
+ else if(r.type==="fill"){const inp=$("#fin");const ck=()=>{const v=normA(inp.value);if(!v)return;inp.disabled=true;finish(r.a.some(a=>normA(a)===v));};$("#ck").onclick=ck;inp.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();ck();}};}
+ else $("#ck").onclick=()=>{const sel=[...document.querySelectorAll("#qcol select")];if(sel.some(x=>x.value===""))return;sel.forEach(x=>x.disabled=true);finish(sel.every((x,j)=>+x.value===r.a[j]));};};
+ show();}
+
+let LESSONS=[];
+function openLesson(id){CUR=LESSONS.find(l=>l.id===id);W=CUR.words;FORMS=CUR.forms||null;PASS=CUR.pass;RQ=CUR.rq;known=prog(id).known;go("cards");}
+let FILT="all",VOL=0,LOADING=true,LOADERR=false;
+function statusOf(l){const g=PR[l.id];if(g&&g.done)return"done";if(g&&(Object.keys(g.known).length||g.quiz||g.read))return"go";return"new";}
+function home(){const n=doneCount(),{cur,nx}=level(n);const pct=nx?Math.round((n-cur[1])/(nx[1]-cur[1])*100):100;
+ const words=Object.values(PR).reduce((a,g)=>a+Object.keys(g.known||{}).length,0),going=LESSONS.filter(l=>statusOf(l)==="go").length;
+ const list=LESSONS.map((l,i)=>({l,i,s:statusOf(l)})).filter(x=>(FILT==="all"||x.s===FILT)&&(!VOL||x.l.vol===VOL));
+ const vols=[...new Set(LESSONS.map(l=>l.vol))].sort();let lastG="";
+ $("#app").innerHTML=`<div class="panel rankbox"><div class="rank">${cur[0]}</div><div>
+  <div class="row" style="justify-content:space-between"><h1 style="margin:0">Cấp ${cur[0]}</h1><span class="muted">${n}/300 bài nghe</span></div>
+  <div class="bar" style="margin:10px 0 4px"><i style="width:${pct}%"></i></div>
+  <div class="small muted" id="sync" style="margin-bottom:4px">${esc(SYNCLBL)}</div><div class="small muted">${nx?`Hoàn thành thêm ${nx[1]-n} bài để lên cấp ${nx[0]}`:"Bạn đã đạt cấp cao nhất"}</div>
+  <div class="ladder">${LEVELS.map(l=>`<div class="${l[0]===cur[0]?"on":""} ${n>=l[1]?"got":""}"><b>${l[0]}</b>${l[1]} bài</div>`).join("")}</div>
+  <div class="stats"><div class="stat"><b>${n}</b><span>bài hoàn thành</span></div><div class="stat"><b>${going}</b><span>bài đang học</span></div><div class="stat"><b>${words}</b><span>từ đã nhớ</span></div></div></div></div>
+ <div class="panel"><h2>Bài nghe</h2><div class="chips">${[[0,"Mọi vol"],...vols.map(v=>[v,"Vol "+v])].map(c=>`<button class="chip ${VOL===c[0]?"on":""}" data-v="${c[0]}">${c[1]}</button>`).join("")}</div><div class="chips">${[["all","Tất cả"],["new","Chưa học"],["go","Đang học"],["done","Hoàn thành"]].map(c=>`<button class="chip ${FILT===c[0]?"on":""}" data-f="${c[0]}">${c[1]}</button>`).join("")}</div>
+ ${list.length?list.map(({l,i,s})=>{const k=Object.keys((PR[l.id]||{}).known||{}).length;const g="Vol "+l.vol+" · Test "+l.test;const hd=g!==lastG?`<h3 class="grp">${g}</h3>`:"";lastG=g;return hd+`<div class="les ${s==="done"?"done":""}"><div class="no">${s==="done"?"✓":(l.pn===1?"P1–2":"P3–4")}</div>
+  <div><h3>${esc(l.title)}</h3><div class="small muted">${esc(l.src)} · ${l.words.length} từ · ${l.rq.length} câu nghe</div>
+  <div class="row" style="gap:8px;margin-top:4px"><span class="st ${s==="done"?"ok":s==="go"?"go":""}">${s==="done"?"Hoàn thành":s==="go"?"Đang học":"Chưa học"}</span><span class="small muted">Đã nhớ ${k}/${l.words.length} từ</span></div>
+  <div class="mini"><i style="width:${k/l.words.length*100}%"></i></div></div>
+  <button class="btn ${s==="done"?"":"pri"}" data-l="${l.id}">${s==="done"?"Ôn lại":s==="go"?"Học tiếp":"Bắt đầu"}</button></div>`;}).join(""):`<p class="muted">Không có bài nào ở mục này.</p>`}${LOADING?`<p class="muted">Đang tải danh sách bài…</p>`:""}${LOADERR?`<p class="muted">Không tải được thêm bài, hãy tải lại trang.</p>`:""}
+ <p class="small muted">Một bài được tính là hoàn thành khi quiz đạt từ 80% và trả lời đúng hết các câu nghe. Bài mới sẽ được thêm vào danh sách này, link app giữ nguyên.</p></div>`;
+ document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{FILT=b.dataset.f;home();});
+ document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{VOL=+b.dataset.v;home();});
+ document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>openLesson(b.dataset.l));}
+
+document.getElementById("vbtn").onclick=()=>{document.getElementById("vpanel").classList.toggle("hide");fillVoices();};
+document.getElementById("vsel").onchange=e=>{chosen=e.target.value;try{localStorage.setItem(VKEY,chosen);}catch(x){}fillVoices();speak("Welcome to Solo IELTS.");};
+document.getElementById("vtest").onclick=()=>speak("It was eerily well preserved. Apart from its missing hair and toenails, it was perfectly intact.");
+fillVoices();
+go("home");
+setSync("Tiến độ đang lưu trên trình duyệt này");
+(async()=>{if(!(window.claude&&window.claude.use))return;
+ claude.use("tts").then(t=>{if(t){CT=t;fillVoices();}}).catch(()=>{});
+ try{const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);if(!db||!user)return;const id=await user.id();if(!id)return;
+  const ref=db.doc("data/users/"+id+"/progress");const snap=await ref.get();const remote=snap.exists?((snap.data()||{}).p||{}):{};
+  for(const [k,v] of Object.entries(remote)){const l=PR[k]||{known:{}};PR[k]={known:Object.assign({},v.known||{},l.known||{}),quiz:!!(v.quiz||l.quiz),read:!!(v.read||l.read),done:!!(v.done||l.done)};}
+  if(CUR)known=prog(CUR.id).known;SYNC={ref,q:Promise.resolve()};
+  try{localStorage.setItem("solo-listen-progress",JSON.stringify(PR));}catch(e){}
+  if(JSON.stringify(remote)!==JSON.stringify(PR))pushSync();
+  setSync("Tiến độ được lưu vào tài khoản Claude của bạn, mở trên máy nào cũng còn");if(tab==="home")home();
+ }catch(e){setSync("Tiến độ đang lưu trên trình duyệt này");}})();
+(window.EMBED?Promise.resolve(window.EMBED):fetch("listen.json").then(r=>{if(!r.ok)throw 0;return r.json();})).then(d=>{LESSONS=LESSONS.concat(d);
+ LESSONS.sort((a,b)=>a.vol-b.vol||a.test-b.test||a.pn-b.pn);LOADING=false;if(tab==="home")home();})
+ .catch(()=>{LOADING=false;LOADERR=true;if(tab==="home")home();});
+}
+</script>
+</body>
+</html>
